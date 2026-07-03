@@ -1,3 +1,8 @@
+---
+name: kwikapi-skill
+description: A skill for integrating and using KwikAPI v3.0.1
+---
+
 # KwikAPI v3.0.1 — API Reference
 
 > Complete parameter reference for all 17 APIs.  
